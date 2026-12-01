@@ -1,8 +1,4 @@
 
-# Advent of Code puzzle inputs
-inputs/
-input.txt
-
 # Local credentials
 .env
 .session
