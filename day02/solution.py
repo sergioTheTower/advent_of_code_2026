@@ -9,13 +9,10 @@ def part1(text: str) -> int:
     left = 0
 
     while textIdx < len(text):
-        puzzleChar = text[textIdx]
-        if puzzleChar == key[right % len(key)]:
+        if text[textIdx] == key[right % len(key)]:
             result += right - left
             textIdx += 1  # next text char
             left = right  # move the window left side so we don't go back
-            right += 1
-            continue
         right += 1
     return result
 
